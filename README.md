@@ -2,11 +2,11 @@
 
 Visit my personal website here: [https://www.jawn.codes/](https://www.jawn.codes/)
 
-- 🦄 Design & Dev at [BoomPop](https://boompop.com/) and [CrystalFruit](https://www.crystalfruit.com/).
-- 🌱 Stepping back into the world of software and product engineering.
+- 🦄 Product, Design, & Dev at [Navan](https://navan.com/) and [CrystalFruit](https://www.crystalfruit.com/).
+- 🌱 Working on a Karaoke app @ https://www.kroaky.app/
 - 👯 Open to collaborating on websites, mobile apps, and graphic design projects
 - 👨🏻‍💻 Pronouns: He/Him
-- 👾 Fun fact: I've been traveling to and selling art at various anime & comic conventions since 2022!
+- 👾 Fun fact: I've rescued 8 cats! See them here: https://www.jawn.codes/cats
 
 This is my personal GitHub account.
 [Freelance GitHub: jawncodes](https://github.com/jawncodes/)
